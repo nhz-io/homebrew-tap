@@ -1,6 +1,6 @@
 cask "credproxy" do
   version "0.8.0"
-  sha256 "277bda759452f67972f55090424f655c7047c21e7e52fa9c8eb2dde98685adc6"
+  sha256 "d764c4238e5e956b6afc393dc4263a8682be3f4eddb75e2bda6a26e3f460b92a"
 
   url "https://github.com/nhz-io/credproxy/releases/download/v#{version}/credproxy-v#{version}-aarch64-apple-darwin.tar.gz"
   name "credproxy"
