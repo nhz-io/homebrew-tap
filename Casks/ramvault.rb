@@ -1,6 +1,6 @@
 cask "ramvault" do
   version "0.1.0"
-  sha256 "d1eb11ad2083849630029a91cf6e09a43cd081f53af3f89115db64cfd903a867"
+  sha256 "2c2dbf08b806839fae943c8882fc3340e931c178f1f1a6b2d552adfc927b4422"
 
   url "https://github.com/nhz-io/ramvault/releases/download/v#{version}/ramvault-v#{version}-aarch64-apple-darwin.tar.gz"
   name "ramvault"

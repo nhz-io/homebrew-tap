@@ -1,6 +1,6 @@
 cask "se-agent" do
   version "0.4.1"
-  sha256 "a3dd85e9f8259b6eae133155a51abec4a262d0405e7029280d99ebfb97057e9c"
+  sha256 "32ebc93e4a2b5ab020e1c8aca3eca8bfa6ffa3ef164bbb469353f189c799a765"
 
   url "https://github.com/nhz-io/se-agent/releases/download/v#{version}/se-agent-v#{version}-aarch64-apple-darwin.tar.gz"
   name "se-agent"
